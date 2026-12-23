@@ -1,3 +1,3 @@
 ## Phonebook App (Backend + Frontend Build)
-App deployed and working in Fly.io
-[https://phonebook-backend-javierotero.fly.dev/](https://phonebook-backend-javierotero.fly.dev/)
+
+REST API built with Node.js and Express, serving the production build of the React frontend.
