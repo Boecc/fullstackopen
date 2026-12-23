@@ -1,46 +1,24 @@
 # Full Stack Open 2025
-My solutions for the [Full Stack Open](https://fullstackopen.com/en/) course offered by the University of Helsinki.
 
-This course serves as a deep dive into modern web development, covering JavaScript, React, Redux, Node.js, MongoDB, GraphQL, TypeScript, React Native, and CI/CD.
+My solutions for the [Full Stack Open](https://fullstackopen.com/en/) course by the University of Helsinki.
 
-## 📂 Repository Structure
+## Progress
 
-The repository is organized by course parts:
-
-## 📂 Repository Structure
-
-- [x] **Part 0:** Fundamentals of Web apps
+- [x] **Part 0:** Fundamentals of web apps
 - [x] **Part 1:** Introduction to React
-- [x] **Part 2:** Communicating with server
-- [x] **Part 3:** Programming a server with NodeJS and Express
+- [x] **Part 2:** Communicating with the server
+- [x] **Part 3:** Programming a server with Node.js and Express
 - [x] **Part 4:** Testing Express servers, user administration
-- [ ] **Part 5:** Testing React apps
-- [ ] **Part 6:** State management with Redux
-- [ ] **Part 7:** React router, custom hooks, styling app with CSS and webpack
-- [ ] **Part 8:** GraphQL
-- [ ] **Part 9:** TypeScript
-- [ ] **Part 10:** React Native
-- [ ] **Part 11:** CI/CD
-- [ ] **Part 12:** Containers
-- [ ] **Part 13:** Relational databases
+- [ ] **Part 5:** Testing React apps (in progress)
 
-## Full Stack Open - Part 3
+## Highlights
 
-## Phonebook App (Backend + Frontend Build)
-App deployed and working in Fly.io
-[https://phonebook-backend-javierotero.fly.dev/](https://phonebook-backend-javierotero.fly.dev/)
+- **[Phonebook](part3):** full stack app, deployed at [phonebook-backend-javierotero.fly.dev](https://phonebook-backend-javierotero.fly.dev/)
+- **[Countries](part2/countries):** country search with weather data from an external API
+- **[Blog list](part5/bloglist-frontend):** React frontend for the [REST API built in part 4](part4)
 
-## 🛠 Technologies Used
+## Technologies
 
-* **Frontend:** React, Redux, React Router, Axios
-* **Backend:** Node.js, Express
-* **Database:** MongoDB, PostgreSQL (for containers/relational parts)
-* **Testing:** Vitest, Cypress, Supertest
-* **Others:** GraphQL, TypeScript, Docker, GitHub Actions
+JavaScript, React, Vite, Axios, Vitest and React Testing Library.
 
-## 📜 Certificate
-
-* In progress...
-
----
-*Created by Boecc*
+Built by [Javier Otero](https://github.com/Boecc).
