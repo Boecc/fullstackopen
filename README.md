@@ -13,7 +13,7 @@ My solutions for the [Full Stack Open](https://fullstackopen.com/en/) course by 
 
 ## Highlights
 
-- **[Phonebook](part3):** full stack app, deployed at [phonebook-backend-javierotero.fly.dev](https://phonebook-backend-javierotero.fly.dev/)
+- **[Phonebook](part3):** full stack app with its own REST API
 - **[Countries](part2/countries):** country search with weather data from an external API
 - **[Blog list](part5/bloglist-frontend):** React frontend for the [REST API built in part 4](part4)
 
